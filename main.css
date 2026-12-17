@@ -1,0 +1,10 @@
+body{
+	text-align:center;
+	background-color: blue;
+
+}
+.b{
+	border: solid 10px;
+	margin: 5px;
+	padding: 20px;
+}
